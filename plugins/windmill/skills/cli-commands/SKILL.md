@@ -628,7 +628,6 @@ sync local with a remote workspaces or the opposite (push or pull)
   - `--yes` - Pull without needing confirmation
   - `--dry-run` - Show changes that would be pulled without actually pushing
   - `--plain-secrets` - Pull secrets as plain text
-  - `--json` - Use JSON instead of YAML
   - `--skip-variables` - Skip syncing variables (including secrets)
   - `--skip-secrets` - Skip syncing only secrets variables
   - `--include-secrets` - Include secrets in sync (overrides skipSecrets in wmill.yaml)
@@ -660,7 +659,6 @@ sync local with a remote workspaces or the opposite (push or pull)
   - `--yes` - Push without needing confirmation
   - `--dry-run` - Show changes that would be pushed without actually pushing
   - `--plain-secrets` - Push secrets as plain text
-  - `--json` - Use JSON instead of YAML
   - `--skip-variables` - Skip syncing variables (including secrets)
   - `--skip-secrets` - Skip syncing only secrets variables
   - `--include-secrets` - Include secrets in sync (overrides skipSecrets in wmill.yaml)
@@ -694,6 +692,8 @@ sync local with a remote workspaces or the opposite (push or pull)
   - `--locks-required` - Fail if scripts or flow inline scripts that need locks have no locks
   - `--auto-metadata` - Automatically regenerate stale metadata (locks and schemas) before pushing
   - `--accept-overriding-permissioned-as-with-self` - Accept that items with a different permissioned_as will be updated with your own user
+  - `--wait-locks` - Wait for the pushed scripts and flows to be locked, and exit with an error if one of the folder's scripts or flows could not be. The changes stay deployed
+  - `--wait-ci-tests` - Wait for the CI tests of the pushed changes to finish, and exit with an error if one fails or cannot run. The changes stay deployed
 
 ### token
 
